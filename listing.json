@@ -1,5 +1,5 @@
 {
-  "name": "dsh-first-run",
+  "name": "@liuhange/dsh-first-run",
   "displayName": {
     "en": "First Run",
     "zh": "首日通关"
@@ -28,7 +28,7 @@
   "commands": [
     "onboard"
   ],
-  "install": "dsh plugin --profile web add dsh-first-run",
+  "install": "dsh plugin --profile web add @liuhange/dsh-first-run",
   "compat": {
     "dsh": ">=0.2.2-rc.5 <0.3.0",
     "node": ">=20",
