@@ -7,7 +7,7 @@ import { STEPS, runStep, writeDemo } from './core/steps.js'
 import { renderCheck, renderDemo, renderStatus, renderUnlock } from './core/render.js'
 import { en, zh } from './i18n.js'
 
-export const name = 'dsh-first-run'
+export const name = '@liuhange/dsh-first-run'
 export const inject = ['tools', 'commands']
 
 const DEFAULT_CONFIG = {
