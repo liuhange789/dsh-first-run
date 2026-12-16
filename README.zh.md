@@ -5,7 +5,7 @@
 ## 安装
 
 ```bash
-dsh plugin --profile web add dsh-first-run
+dsh plugin --profile web add @liuhange/dsh-first-run
 ```
 
 装好之后直接用一句话问，或者敲斜杠命令：
@@ -53,7 +53,7 @@ Next: onboard_check({ step: "runtime" }) — or run /onboard <step>.
 ## 兼容性
 
 - `dsh` >= 0.2.2-rc.5 < 0.3.0，实测版本 0.2.2-rc.5；Node >= 20。
-- 以 DSH bundle 形式发布（`dsh.bundle.patch` + `cordis.patch.yml`），`--dump-config` 里能看到 `# == dsh-first-run` 这一层。
+- 以 DSH bundle 形式发布（`dsh.bundle.patch` + `cordis.patch.yml`），`--dump-config` 里能看到 `# == @liuhange/dsh-first-run` 这一层。
 - MIT。不要账号、不发遥测、没有后端、也不要求自己的 API key：用 DSH 已配好的模型。
 
 ## 安全与数据
