@@ -5,7 +5,7 @@ The first hour with DSH is the hardest one, and nobody documents it: the docs sp
 ## Install
 
 ```bash
-dsh plugin --profile web add dsh-first-run
+dsh plugin --profile web add @liuhange/dsh-first-run
 ```
 
 Then just ask in plain language, or run the slash command:
@@ -53,7 +53,7 @@ Next: onboard_check({ step: "runtime" }) — or run /onboard <step>.
 ## Compatibility
 
 - `dsh` >= 0.2.2-rc.5 < 0.3.0, tested on 0.2.2-rc.5. Node >= 20.
-- Ships as a DSH bundle (`dsh.bundle.patch` + `cordis.patch.yml`), so `--dump-config` shows a `# == dsh-first-run` layer.
+- Ships as a DSH bundle (`dsh.bundle.patch` + `cordis.patch.yml`), so `--dump-config` shows a `# == @liuhange/dsh-first-run` layer.
 - MIT. No account, no telemetry, no backend, and no API key of its own: it uses the model DSH already has.
 
 ## Safety and data
