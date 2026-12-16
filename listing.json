@@ -1,0 +1,39 @@
+{
+  "name": "dsh-first-run",
+  "displayName": {
+    "en": "First Run",
+    "zh": "首日通关"
+  },
+  "tagline": {
+    "en": "A guided first hour inside DSH: verify the runtime, pick a provider, run one safe demo that actually writes a file, then unlock six version-pinned plugins worth installing first.",
+    "zh": "从装好到跑出第一个结果，10 分钟"
+  },
+  "description": {
+    "en": "A guided first hour inside DSH: verify the runtime, pick a provider, run one safe demo that actually writes a file, then unlock six version-pinned plugins worth installing first. No API key needed to start.",
+    "zh": "装好 DSH 后的第一个小时有人管：自检运行时、选模型、跑一个真正会写文件的示例，再解锁六个值得先装的插件。开箱不用先配 API key，每一步都能断点续做。"
+  },
+  "tags": [
+    "dsh",
+    "onboarding",
+    "getting-started",
+    "setup",
+    "beginner"
+  ],
+  "tools": [
+    "onboard_status",
+    "onboard_check",
+    "onboard_demo",
+    "onboard_unlock"
+  ],
+  "commands": [
+    "onboard"
+  ],
+  "install": "dsh plugin --profile web add dsh-first-run",
+  "compat": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0",
+    "node": ">=20",
+    "l5": true
+  },
+  "license": "MIT",
+  "price": 0
+}

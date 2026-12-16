@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "First Run",
+    "description": "A guided first hour inside DSH: verify the runtime, pick a provider, run one safe demo that actually writes a file, then unlock six version-pinned plugins worth installing first. No API key needed to start."
+  }
+}
