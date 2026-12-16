@@ -1,5 +1,5 @@
 {
-  "name": "dsh-first-run",
+  "name": "@liuhange/dsh-first-run",
   "version": "0.1.0",
   "description": "A guided first hour inside DSH: verify the runtime, pick a provider, run one safe demo that actually writes a file, then unlock six version-pinned plugins worth installing first. No API key needed to start.",
   "keywords": [
