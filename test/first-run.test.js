@@ -56,7 +56,7 @@ function withEnv(home, extra = {}) {
 }
 
 test('plugin exposes the DSH contract', () => {
-  assert.equal(name, 'dsh-first-run')
+  assert.equal(name, '@liuhange/dsh-first-run')
   assert.deepEqual([...inject], ['tools', 'commands'])
   assert.equal(FIRST_PLUGINS.length, 6)
   assert.ok(FIRST_PLUGINS.every((plugin) => plugin.name && plugin.version && plugin.why))
